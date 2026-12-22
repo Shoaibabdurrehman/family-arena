@@ -1,12 +1,12 @@
 # Family Arena
 
-**ADU Game Day: an interactive family tournament web app**
+**Abu Dhabi University Game Day AI competition: an interactive family tournament web app**
 
 Family Arena is a responsive React app for running two-team family mini-game tournaments. Players can capture or upload gameplay images and videos, review AI referee decisions, and follow a live session leaderboard. The interface is available in English and Arabic.
 
 **Live demo:** https://rococo-genie-56a3b2.netlify.app
 
-Built by **Shoaib and team** as a collaborative student project. Full team credits will be added as members join the repository.
+Built by **Shoaib and team** for the **Abu Dhabi University Game Day AI competition**. Full team credits will be added as members join the repository.
 
 ## What it does
 
