@@ -1,12 +1,20 @@
 # Family Arena
 
-**Abu Dhabi University Game Day AI competition: an interactive family tournament web app**
+**Abu Dhabi University 6th Annual College of Engineering STEM Programming with AI Competition — Game Day**
 
 Family Arena is a responsive React app for running two-team family mini-game tournaments. Players can capture or upload gameplay images and videos, review AI referee decisions, and follow a live session leaderboard. The interface is available in English and Arabic.
 
 **Live demo:** https://rococo-genie-56a3b2.netlify.app
 
-Built by **Shoaib and team** for the **Abu Dhabi University Game Day AI competition**. Full team credits will be added as members join the repository.
+Built by **Shoaib and team** for **Abu Dhabi University's 6th Annual College of Engineering STEM Programming with AI Competition** (Game Day), held on October 29, 2026. Full team credits will be added as members join the repository.
+
+## Certificate of Participation
+
+Shoaib Rehman received a Certificate of Participation from Abu Dhabi University, College of Engineering for this competition.
+
+[![Certificate of Participation](docs/certificate-of-participation.png)](docs/certificate-of-participation.pdf)
+
+[View the certificate PDF](docs/certificate-of-participation.pdf)
 
 ## What it does
 
